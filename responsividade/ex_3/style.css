@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contaneir{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+
+}
+
+.coluna{
+    flex: 1; /* Faz a coluna ocupar o mesmo espaço que as outras dentro do container*/
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+ 
+@media ( max-width:768px){
+    .contaneir{
+        flex-direction: column; /*quando deixa a tela no tamanho do celular deixa um item de baixo do outro*/
+    }
+
+    
+
+}

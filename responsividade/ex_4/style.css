@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul{
+    list-style: none; /* Muda as bolinhas dos indicies */
+    
+    
+    
+}
+nav{
+    background-color: #74aed4;
+    padding: 0 20px; /* Adiciona espaçamento interno a esquerda e a direita 
+    (oq é igual a padding-left e padding-right) */
+
+    justify-content: space-between;
+    align-items: center;
+
+}
+nav,ul{
+    display: flex;
+    flex-direction: row;
+
+}
+
+li{
+    padding: 0 20px;
+    transition: all 0.5s;
+    list-style: none;
+
+}
+
+li:hover,h1:hover{
+    cursor: pointer; /* Some o mouse e aparece uma mãozinha*/
+    opacity: 0.8; /* Deixa o intem mais claro ao passar o mouse*/
+    background-color: aliceblue;/* Quando passa o cursosr encima ele faz tipo um quadrado em cima*/
+    font-size: 20px;
+    
+}
+@media (max-width:768px){
+    nav{
+        flex-direction: column;
+    }
+
+}
+/* a tag text-decoraction:none; tinha o azul sublinhado q fica n em um texto */
+/* o display : block; faz um elemento  ocupar o mesmo espaço que as outras dentro do container*/ 
